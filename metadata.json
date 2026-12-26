@@ -1,0 +1,6 @@
+{
+  "name": "MangaPlaza",
+  "description": "MangaPlaza offers a vast selection of officially licensed manga with over 170,000+ quality translated chapters to choose from. Find your next favorite with ease!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
